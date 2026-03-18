@@ -1,0 +1,18 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Template buat custom crafting",
+        "name": "Crafting Bebas",
+        "uuid": "99e6cbab-94a9-45ca-b149-7bef66e40560",
+        "version": [ 1, 0, 1 ],
+        "min_engine_version": [ 1, 19, 0 ]
+    },
+    "modules": [
+        {
+            "description": "Template buat custom crafting",
+            "type": "data",
+            "uuid": "ff1878c0-3854-4ede-a409-574672b83a2c",
+            "version": [1, 0, 1]
+        }
+    ]
+}
